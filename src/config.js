@@ -8,7 +8,7 @@ const UTA = {
   2023: 770592,
   2024: 807528,
   2025: 834504,
-  2026: 869280, // 2026-11 (provisorio, falta diciembre) https://www.sii.cl/valores_y_fechas/utm/utm2026.htm
+  2026: 873624, // https://www.sii.cl/valores_y_fechas/utm/utm2026.htm
 };
 
 // Valor UF al 31 de diciembre en https://www.sii.cl/valores_y_fechas/index_valores_y_fechas.html
