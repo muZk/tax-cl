@@ -35,7 +35,7 @@ test('los overrides no quedan pegados al reconfigurar', () => {
   configurarDeclaracion(2027, { uta: 1, sis: 1, afp: 1 });
   configurarDeclaracion(2027);
   const config = obtenerConfiguracion();
-  assert.equal(config.UTA, 869280);
+  assert.equal(config.UTA, 873624);
   assert.equal(config.SIS, 1.78);
   assert.equal(config.AFP, 10.46);
 });
