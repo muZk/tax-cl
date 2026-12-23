@@ -21,7 +21,7 @@ const UF = {
   2023: 36789.36,
   2024: 38416.69,
   2025: 39727.96,
-  2026: 41295.46, // 2026-11-09 (provisorio, falta 31 de diciembre) https://www.sii.cl/valores_y_fechas/uf/uf2026.htm
+  2026: 41678.5, // https://www.sii.cl/valores_y_fechas/uf/uf2026.htm
 };
 
 const RETENCION = {
@@ -78,12 +78,11 @@ const SIS = {
   2023: 1.47,
   2024: 1.49,
   2025: 1.49,
-  // 2026: provisorio. 1,78% rige para remuneraciones de agosto a octubre 2026 (SP Oficio Ord. 15.295),
-  // falta la tasa de noviembre/diciembre y la que publique la SP para el AT 2027. La renta usa la vigente a diciembre
+  // 2026: 1,79% para remuneraciones de diciembre 2026 (Previred, indicadores de diciembre 2026). La renta
+  // usa la vigente a diciembre
   // (https://previsionsocial.gob.cl/wp-content/uploads/2026/01/20251218-Documento-Independientes-CCP-VF.pdf)
-  // https://www.spensiones.cl/portal/institucional/594/w3-propertyvalue-9917.html
-  // https://www.previred.com/indicadores-previsionales/
-  2026: 1.78,
+  // https://www.previred.com/wp-content/uploads/2026/12/Indicadores-Previsionales-Previred-Diciembre-2026.pdf
+  2026: 1.79,
 };
 
 // 10% + comisión de la AFP más barata (Uno: 0,49% hasta sep 2025, 0,46% desde oct 2025)
